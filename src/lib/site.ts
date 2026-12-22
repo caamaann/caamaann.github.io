@@ -4,7 +4,7 @@ import { socialLinks } from "@/lib/data";
  * Canonical site URL used for metadata, OG images, robots & sitemap.
  * This is a static URL for the GitHub Pages deployment.
  */
-const siteUrl = "https://caamaann.github.io";
+const siteUrl = "https://caamaann.io";
 
 export const siteConfig = {
   name: "Muhammad Salman Al Hafizh",
