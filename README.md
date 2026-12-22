@@ -3,7 +3,7 @@
 Personal portfolio of a Fullstack Engineer specializing in frontend web
 development. Built with Next.js and statically exported to **GitHub Pages**.
 
-🔗 Live: https://caamaann.github.io
+🔗 Live: https://caamaann.io
 
 ## Tech stack
 

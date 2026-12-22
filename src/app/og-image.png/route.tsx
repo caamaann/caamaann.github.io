@@ -68,7 +68,7 @@ export async function GET() {
             display: "flex",
           }}
         >
-          caamaann.github.io
+          caamaann.io
         </div>
       </div>
     ),
