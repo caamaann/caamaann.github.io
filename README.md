@@ -54,6 +54,13 @@ client bundle at build time). Either:
 > Repo **Settings → Secrets and variables → Actions → Variables**
 > Name: `NEXT_PUBLIC_WEB3FORMS_KEY` · Value: your Web3Forms access key
 
+## VeloKas download page
+
+`public/velokas/` is https://caamaann.io/velokas/, the official download page of
+the VeloKas cashier app: plain HTML, CSS and JavaScript, separate from the
+portfolio's React code. `app.js` asks `api.caamaann.io` for the latest released
+version. The APK itself is not in this repo.
+
 ## SEO & metadata
 
 - Open Graph / Twitter card image generated at build (`opengraph-image.tsx`)
