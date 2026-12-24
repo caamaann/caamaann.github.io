@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://api.caamaann.io; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="VeloKas, aplikasi kasir untuk tablet Android. Halaman unduh resmi."
+    />
+    <link rel="canonical" href="https://caamaann.io/velokas/" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <title>VeloKas – aplikasi kasir untuk tablet Android</title>
+  </head>
+  <body>
+    <main>
+      <img class="logo" src="logo.svg" alt="VeloKas" width="185" height="40" />
+      <section class="hero">
+        <div>
+          <h1>Aplikasi kasir untuk tablet Android</h1>
+          <p class="muted">
+            VeloKas mencatat penjualan, stok, dan hutang pelanggan di toko Anda.
+            Berjualan tetap jalan saat internet mati, dan datanya dikirim
+            sendiri saat tersambung lagi.
+          </p>
+          <div id="release" aria-live="polite">
+            <p>Memuat versi terbaru…</p>
+          </div>
+          <noscript>
+            <p>Nyalakan JavaScript di browser untuk mengunduh.</p>
+          </noscript>
+        </div>
+        <figure id="qr">
+          <img
+            src="qr.svg"
+            alt="QR ke halaman ini"
+            width="192"
+            height="192"
+          />
+          <figcaption class="muted small">
+            Pindai dengan tablet kasir untuk membuka halaman ini di sana.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>Cara memasang</h2>
+        <ol>
+          <li>
+            <div>
+              <h3>1. Unduh dan buka berkasnya</h3>
+              <p class="muted">
+                Ketuk Unduh APK di tablet. Bila browser memberi peringatan,
+                tetap unduh. Sesudah selesai, buka berkasnya.
+              </p>
+            </div>
+            <div class="picture" aria-hidden="true">
+              <b>velokas.apk</b>
+              <span class="muted">Unduhan selesai</span>
+              <span class="chip">Buka</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>2. Izinkan pemasangan</h3>
+              <p class="muted">
+                Android menahan aplikasi dari luar Play Store. Ketuk Setelan,
+                nyalakan izin untuk sumber ini, lalu kembali.
+              </p>
+            </div>
+            <div class="picture" aria-hidden="true">
+              <b>Instal aplikasi tidak dikenal</b>
+              <span class="row">Izinkan dari sumber ini <i></i></span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>3. Pasang</h3>
+              <p class="muted">Ketuk Instal dan tunggu sampai selesai.</p>
+            </div>
+            <div class="picture" aria-hidden="true">
+              <b>VeloKas</b>
+              <span class="muted">Instal aplikasi ini?</span>
+              <span class="chip">Instal</span>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>4. Aktifkan</h3>
+              <p class="muted">
+                Buka VeloKas, lalu ketik kode aktivasi yang Anda terima.
+              </p>
+            </div>
+            <div class="picture" aria-hidden="true">
+              <b>Kode aktivasi</b>
+              <span class="code">XXXXX-XXXXX-XXXXX</span>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="check" hidden>
+        <h2>Memastikan berkasnya asli</h2>
+        <p class="muted">
+          Bila Anda mengunduh di laptop Windows, buka Command Prompt di folder
+          unduhan dan jalankan perintah ini:
+        </p>
+        <code id="command"></code>
+        <p class="muted">Hasilnya harus sama persis dengan SHA-256 ini:</p>
+        <code id="sha256"></code>
+        <button id="copy" type="button" class="outline">Salin SHA-256</button>
+        <p class="warning">
+          Bila tidak sama, jangan dipasang. Hapus berkasnya, lalu unduh ulang
+          dari halaman ini.
+        </p>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
