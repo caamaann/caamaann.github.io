@@ -19,7 +19,13 @@
   </head>
   <body>
     <main>
-      <img class="logo" src="logo.svg" alt="VeloKas" width="185" height="40" />
+      <header>
+        <img src="logo.svg" alt="VeloKas" width="185" height="40" />
+        <nav>
+          <a href="#manual">Buku panduan</a>
+          <a href="#faq">Pertanyaan</a>
+        </nav>
+      </header>
       <section class="hero">
         <div>
           <h1>Aplikasi kasir untuk tablet Android</h1>
@@ -119,6 +125,56 @@
           dari halaman ini.
         </p>
       </section>
+
+      <!-- manual -->
+      <section id="manual">
+        <h2>Buku panduan</h2>
+        <p class="muted">
+          Langkah demi langkah dengan gambar, dari memasang tablet sampai tutup kasir. Untuk aplikasi versi 0.1.5, edisi 25 Desember 2026.
+        </p>
+        <a class="button outline" href="VeloKas-Buku-Panduan.pdf">Buka buku panduan</a>
+        <p class="muted small">PDF, 49 halaman, 3,5 MB</p>
+        <a class="button outline" href="VeloKas-User-Manual.pdf" lang="en">Open the English manual</a>
+        <p class="muted small">PDF, 49 halaman, 3,5 MB</p>
+      </section>
+
+      <section id="faq">
+        <h2>Pertanyaan yang sering diajukan</h2>
+        <h3>Umum</h3>
+        <div class="questions">
+          <details><summary>Apakah saya bisa berjualan tanpa internet?</summary><p>Bisa, paling lama 7 hari berturut-turut. Lihat <a href="VeloKas-Buku-Panduan.pdf#nameddest=offline">Saat internet mati</a>.</p></details>
+          <details><summary>Apakah nota hilang bila tablet mati mendadak?</summary><p>Tidak. Nota yang sudah tersimpan tetap ada, dan keranjang yang belum dibayar kembali saat aplikasi dibuka.</p></details>
+          <details><summary>Bisakah dua tablet dipakai bersamaan?</summary><p>Bisa. Setiap tablet punya kode aktivasi, shift, dan laci sendiri. Stok dan pelanggan sama untuk semuanya.</p></details>
+          <details><summary>Bisakah VeloKas dipakai di HP?</summary><p>Aplikasi kasir dibuat untuk tablet. Dari HP, Admin bisa membuka <a href="VeloKas-Buku-Panduan.pdf#nameddest=web">web toko</a>.</p></details>
+          <details><summary>Apakah penyedia aplikasi bisa melihat penjualan saya?</summary><p>Panel penyedia aplikasi hanya menampilkan data toko, tablet, dan lisensi. Penjualan, stok, dan pelanggan Anda tidak tampil di sana.</p></details>
+        </div>
+        <h3>Penjualan dan uang</h3>
+        <div class="questions">
+          <details><summary>Kenapa harga totalnya lebih murah dari hitungan saya?</summary><p>Aplikasi memilih gabungan kemasan yang paling murah untuk pembeli, misalnya 1 dus dan 5 pcs untuk 45 mi. Rinciannya tertulis di bawah nama barang.</p></details>
+          <details><summary>Bisakah Kasir mengubah harga?</summary><p>Tidak. Harga hanya diubah Admin. Kasir bisa memberi diskon sampai batas yang diatur Admin.</p></details>
+          <details><summary>Kenapa saya tidak bisa melihat uang yang seharusnya ada di laci?</summary><p>Angka itu baru tampil sesudah Anda menghitung uangnya di tutup kasir, supaya hitungannya jujur.</p></details>
+          <details><summary>Saya salah mengetik uang yang diterima. Bagaimana?</summary><p>Bila nota belum disimpan, ketik ulang angkanya. Bila sudah, <a href="VeloKas-Buku-Panduan.pdf#nameddest=nota-batal">batalkan notanya</a> dengan PIN Admin, lalu buat lagi.</p></details>
+          <details><summary>Apakah pembayaran QRIS masuk ke rekening saya sendiri?</summary><p>Ya. VeloKas menampilkan QRIS toko Anda. Uangnya langsung ke akun Anda dan tidak lewat VeloKas.</p></details>
+          <details><summary>Kenapa saya harus memeriksa QRIS sendiri?</summary><p>QRIS statis tidak memberi kabar ke aplikasi. Hanya mutasi di akun toko yang membuktikan uangnya masuk.</p></details>
+        </div>
+        <h3>Barang dan stok</h3>
+        <div class="questions">
+          <details><summary>Kenapa stok bisa minus?</summary><p>Karena barang dijual melebihi catatan, biasanya sebab ada barang masuk yang belum dicatat. Catat <a href="VeloKas-Buku-Panduan.pdf#nameddest=barang-restock">restock</a>-nya, atau betulkan lewat <a href="VeloKas-Buku-Panduan.pdf#nameddest=barang-penyesuaian">penyesuaian</a>.</p></details>
+          <details><summary>Bisakah saya menghapus barang?</summary><p>Barang tidak dihapus, tetapi dinonaktifkan, supaya nota lama tetap bisa dibaca.</p></details>
+          <details><summary>Bagaimana menjual barang per kilogram dan per karung?</summary><p>Pilih jenis <b>Timbangan</b>, lalu tambahkan karung sebagai satuan, misalnya isi 25 kg.</p></details>
+          <details><summary>Bagaimana mengubah harga banyak barang sekaligus?</summary><p>Belum bisa lewat Excel, karena impor hanya menambah barang baru. Ubah satu per satu. Di laptop lewat <a href="VeloKas-Buku-Panduan.pdf#nameddest=web">web toko</a> biasanya lebih cepat.</p></details>
+        </div>
+        <h3>Akun dan lisensi</h3>
+        <div class="questions">
+          <details><summary>Tablet saya ganti. Apakah datanya ikut?</summary><p>Ya. Data yang sudah terkirim diunduh ke tablet baru. Pastikan tablet lama menunjukkan <b>0 tertunda</b> sebelum diganti.</p></details>
+          <details><summary>Apa yang terjadi bila saya terlambat memperpanjang?</summary><p>Anda punya masa tenggang 7 hari. Sesudah itu tablet hanya bisa melihat data sampai kode baru dimasukkan. Data tidak dihapus.</p></details>
+          <details><summary>Apa batas paket gratis?</summary><p>Satu tablet, 100 produk aktif, dan 300 nota per bulan.</p></details>
+        </div>
+        <p>
+          Belum terjawab? Cari pesan yang Anda lihat di bab <a href="VeloKas-Buku-Panduan.pdf#nameddest=masalah">Masalah dan jalan keluarnya</a>.
+        </p>
+      </section>
+      <!-- /manual -->
     </main>
     <script src="app.js"></script>
   </body>
